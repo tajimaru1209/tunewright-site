@@ -1,0 +1,111 @@
+:root {
+  --bg: #faf7f2;
+  --ink: #241e15;
+  --ink-dim: #6d6250;
+  --accent: #d9740f;
+  --border: #e6ddce;
+  --card: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #18140f;
+    --ink: #f3ede2;
+    --ink-dim: #b5a993;
+    --accent: #f28d26;
+    --border: #372e22;
+    --card: #221c15;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif;
+  line-height: 1.8;
+  padding: 48px 20px 80px;
+}
+
+.wrap {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+h1 {
+  font-size: 28px;
+  margin: 0 0 8px;
+  line-height: 1.4;
+}
+
+.updated {
+  font-size: 13px;
+  color: var(--ink-dim);
+  margin-bottom: 40px;
+}
+
+h2 {
+  font-size: 18px;
+  margin: 40px 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+p, li {
+  font-size: 15px;
+  color: var(--ink-dim);
+}
+
+a {
+  color: var(--accent);
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px 24px;
+  margin: 24px 0;
+}
+
+.card p {
+  margin: 4px 0;
+}
+
+.card .label {
+  font-size: 12px;
+  color: var(--ink-dim);
+  letter-spacing: 0.04em;
+}
+
+.card .value {
+  font-size: 16px;
+  color: var(--ink);
+}
+
+footer {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+  color: var(--ink-dim);
+}
+
+nav.crumbs {
+  font-size: 13px;
+  color: var(--ink-dim);
+  margin-bottom: 32px;
+}
+.ja{color:var(--ink-dim);font-size:14px}
